@@ -1,0 +1,7 @@
+{
+  "name": "Speed 2",
+  "description": "تطبيق سهل وسلس لإدارة المصاريف اليومية وطلبات التوصيل وحساب الأرباح والنسب",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
